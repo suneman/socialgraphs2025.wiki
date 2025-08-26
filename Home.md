@@ -7,7 +7,7 @@ The class is taught flipped classroom style, where the lecture and homework elem
 
 **Location**
 
-The class is located in **B303-A43**. (And remember that we start lectures Wednesday at 9am)
+The class is located in **B303-A44**. (And remember that we start lectures Wednesday at 9am)
 
 <!--
 **Assignments**
