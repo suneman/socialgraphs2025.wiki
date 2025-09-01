@@ -15,11 +15,11 @@ The class is located in **B303-A44**. (And remember that we start lectures **Wed
 * Assignment 2 is available [here](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/assignments/Assignment2.ipynb).
 -->
 
-<p style="color: rgb(255, 165, 0);">
+
 
 **Lectures**
 
-* **[Before week 1](https://nbviewer.org/github/suneman/socialgraphs2025/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. Most likely, this class works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. <p style="color: green;">If for some reason, the link above isn't working, you can also view the page directly on GitHub, [here](https://github.com/suneman/socialgraphs2025/blob/main/lectures/How_To_Take_This_Class.ipynb), but on that link the video won't render, so you can see that [here](https://www.youtube.com/watch?v=NHr6Jzy9q_A).</p>
+* **[Before week 1](https://nbviewer.org/github/suneman/socialgraphs2025/blob/main/lectures/How_To_Take_This_Class.ipynb)**. Take a look at this page before you do anything. Most likely, this class works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. <p style="color: rgb(255, 165, 0);">If for some reason, the link above isn't working, you can also view the page directly on GitHub, [here](https://github.com/suneman/socialgraphs2025/blob/main/lectures/How_To_Take_This_Class.ipynb), but on that link the video won't render, so you can see that [here](https://www.youtube.com/watch?v=NHr6Jzy9q_A).</p>
 
 * **[Python BootCamp](https://nbviewer.org/github/suneman/socialgraphs2025/blob/main/lectures/PythonBootcamp.ipynb)**. Python is the key tool we use in this class. If you don't feel 100% ready this notebook offers a quick refresher course. If for some reason, the link above isn't working, you can also view the page directly on GitHub, [here](https://github.com/suneman/socialgraphs2025/blob/main/lectures/PythonBootcamp.ipynb), but on that link the video won't render, so you can see that [here](https://www.youtube.com/watch?v=H9YrBVIcXS4).
 
