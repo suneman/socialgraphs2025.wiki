@@ -20,7 +20,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 We will be grading your .ipynb file, it should be uploaded via DTU Learn.
 
-* Assignments should be handed in in groups; see https://github.com/SocialComplexityLab/socialgraphs2024/wiki/Groups for details.
+* Assignments should be handed in in groups; see https://github.com/suneman/socialgraphs2025/wiki/Groups for details.
 * For the delivery:
 
 
