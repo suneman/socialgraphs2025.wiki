@@ -1,6 +1,6 @@
 #### About network science
 
-* *Network Science* by Albert-Laszlo Barabasi. It's freely available [here](http://barabasi.com/networksciencebook/).
+* *Network Science* by Albert-Laszlo Barabasi. It's freely available [here](http://networksciencebook.com).
 * I also highly recommend *The Atlas for the Aspiring Network Scientist* by the brilliant (and Copenhagen based) Michele Coscia. It's freely available [here](https://www.networkatlas.eu)
 
 #### About natural language processing (NLP)
