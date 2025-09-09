@@ -17,7 +17,7 @@ Week 5
   - ***Reading***: This week, the reading is mostly for reference. It's for you to have a place to go, if you want more detailed information about the topics that I cover in the video lectures. Thus, I recommend you check out Chapter 9 of the network science book. In particular, we'll delve into section 9.4 in the exercises. We will also talk a little bit about degree correlations - you can read about those in Chapter 7.
 
 Week 6
-  - ***Reading***: Natural Language Processing with Python (NLPP) Chapter 1, Sections 1.1, 1.2, 1.3. (It's [avaukabke online](http://www.nltk.org/book/)) ***and*** NLPP Chapter 2.1 - 2.4. 
+  - ***Reading***: Natural Language Processing with Python (NLPP) Chapter 1, Sections 1.1, 1.2, 1.3. (It's [available online](http://www.nltk.org/book/)) ***and*** NLPP Chapter 2.1 - 2.4. 
 
 Week 7
   - ***Reading I***: NLPP Chapter 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.9, and 3.10. It's not important that you go in depth with everything here - the key think is that you know that Chapter 3 of this book exists, and that it's a great place to return to if you're ever in need of an explanation of regular expressions, unicode, etc. We will also work with network communities.
