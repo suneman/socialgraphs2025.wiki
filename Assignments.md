@@ -34,7 +34,7 @@ We will be grading your .ipynb file, it should be uploaded via DTU Learn.
 * Read the text carefully - make sure you understand the question. And make sure that you answer all sub-questions, etc. (It's easy to miss something, so be thorough).
 * Do not solve all exercises in a single code cell. Split your code according to the questions
 * The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc.)
-* Format your plots properly. Axes must be labeled, use `%matplotlib inline`, etc. 
+* Format your plots properly. Axes must be labeled, etc. 
 * ***Make sure there is text explaining each figure***. Use scientific papers as a gold standard for how to comment on figures. 
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc.) - if you make an observation, support it with data.
