@@ -9,12 +9,8 @@ The class is taught flipped classroom style, where the lecture and homework elem
 
 The class is located in **B303-A44**. (And remember that we start lectures **Wednesday at 9am**)
 
-<!--
 **Assignments**
-* Assignment 1 is available [here](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/assignments/Assignment1.ipynb).
-* Assignment 2 is available [here](https://github.com/SocialComplexityLab/socialgraphs2024/blob/main/assignments/Assignment2.ipynb).
--->
-
+* Assignment 1 is available [here](https://github.com/suneman/socialgraphs2025/blob/main/assignments/Assignment1.ipynb).
 
 
 **Lectures**
