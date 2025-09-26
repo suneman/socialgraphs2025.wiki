@@ -36,6 +36,7 @@ We will be grading your .ipynb file, it should be uploaded via DTU Learn.
 * The notebook is designed to contain your code, so _do_ include it. But do keep it short & neat (minimize long outputs, etc.)
 * Format your plots properly. Axes must be labeled, etc. 
 * ***Make sure there is text explaining each figure***. Use scientific papers as a gold standard for how to comment on figures. 
+* Include a section at the end with a short statement about how each group member contributed to the work.
 * Make sure that you use references when they're needed and follow academic standards.
 * Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc.) - if you make an observation, support it with data.
 
