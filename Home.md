@@ -46,3 +46,7 @@ The class is located in **B303-A44**. (And remember that we start lectures **Wed
 and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
   - ***Reading IV*** (*Optional*): Chapter 9 of the *Network Science Book*. 
 
+* [Week 8: NLTK III, Putting it all together](https://nbviewer.org/github/suneman/socialgraphs2025/blob/main/lectures/Week8.ipynb). We continue to get get real with both language and text - and dig into the sentiment around the country artists. As always, in case the link above doesn't work, you can also see the file here on [github](https://github.com/suneman/socialgraphs2025/blob/main/lectures/Week8.ipynb).
+  - ***Reading***: [Temporal Patterns of Happiness and Information in a Global Social Network: Hedonometrics 
+and Twitter](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0026752) 
+
