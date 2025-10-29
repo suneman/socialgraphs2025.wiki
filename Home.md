@@ -11,6 +11,7 @@ The class is located in **B303-A44**. (And remember that we start lectures **Wed
 
 **Assignments**
 * Assignment 1 is available [here](https://github.com/suneman/socialgraphs2025/blob/main/assignments/Assignment1.ipynb).
+* Assignment 2 is available [here](https://github.com/suneman/socialgraphs2025/blob/main/assignments/Assignment2.ipynb).
 
 
 **Lectures**
