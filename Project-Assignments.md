@@ -16,7 +16,7 @@ Here are some example datasets that it might be fun to work with.
 * [Wikileaks](https://wikileaks.org/index.en.html)
 * [BlueSky](https://docs.bsky.app)
 * More examples can be found in [Jim Bagrow's list](http://bagrow.com/dsv/datasets.html)
-* I also asked Claude to research [cool dataset from the last five years](https://claude.ai/public/artifacts/af0fbbf0-e9b0-4207-9369-a58e6d9ee489).
+* I also asked Claude to research [cool dataset from the last five years](https://claude.ai/public/artifacts/af0fbbf0-e9b0-4207-9369-a58e6d9ee489). I'm not sure that list is super useful, but I definitely think that LLMs are useful for brainstorming.
 * And _new ideas for datasets are very welcome_. You should work with something that interests you - that way the project will be much more fun to work on.
 
 **Combining datasets is encouraged**. This is a top way to learn new things (e.g. how the weather impacts network structures on Reddit or something)
