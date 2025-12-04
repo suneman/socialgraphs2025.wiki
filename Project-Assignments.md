@@ -36,7 +36,7 @@ The first part of the final project is **a 1 min movie**, which should explain t
 
 But other than that, there are no constraints on the video format. And we do appreciate funny/inventive/beautiful movies, although the academic content is most important. Note that we'll display the movie to the entire class. **The movie may be shorter than 1:30, but not longer!**
 
-> Handing in the assignment: Simply upload your video to DTU Learn.
+> **Handing in Project Assignment A**: Simply upload your video to DTU Learn.
 > 
 
 ## Project Assignment B
@@ -92,8 +92,9 @@ The notebook should contain the code for your analyses. We appreciate if noteboo
   - Write in more detail about your choices in data cleaning and preprocessing
   - Did you do analyses / calculate statistics that didn't make it to the main text, put them here.
 
-> Handing in the assignment: Simply upload your `.pdf` to DTU Learn (just like the other assignments). And link to the Explainer Notebook on GitHub from the paper's method section. (we do check timestamps, so don't edit the Explainer Notebook after the handing date).
+> **Handing in Project Assignment B**: Simply upload your `.pdf` to DTU Learn (just like the other assignments). And link to the Explainer Notebook on GitHub from the paper's method section. (we do check timestamps, so don't edit the Explainer Notebook after the handing date). By popular demand, you may also upload a zipfile with your `.pdf` and Jupyter Notebook.
 > 
+
 
 # What we look at when we grade
 
