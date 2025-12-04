@@ -54,6 +54,10 @@ The deliverables for Project Assignment B are.
 * **A Paper** (`.pdf` format). The paper should contain your analysis, it should tell the story about the data and the research finding. 
 * **An Explainer Notebook** (`.ipynb` format). The Notebook should contain all the behind the scenes stuff, You should link to the notebook from the paper (in the *Methods* section). 
 
+> **Handing in Project Assignment B**: Simply upload your `.pdf` to DTU Learn (just like the other assignments). And link to the Explainer Notebook on GitHub from the paper's method section. (we do check timestamps, so don't edit the Explainer Notebook after the handing date). By popular demand, you may also upload a zipfile with your `.pdf` and Jupyter Notebook.
+> 
+
+
 ## More about the paper
 
 Click on the link below to hear me talk about the elements of scientific papers. 
@@ -92,8 +96,6 @@ The notebook should contain the code for your analyses. We appreciate if noteboo
   - Write in more detail about your choices in data cleaning and preprocessing
   - Did you do analyses / calculate statistics that didn't make it to the main text, put them here.
 
-> **Handing in Project Assignment B**: Simply upload your `.pdf` to DTU Learn (just like the other assignments). And link to the Explainer Notebook on GitHub from the paper's method section. (we do check timestamps, so don't edit the Explainer Notebook after the handing date). By popular demand, you may also upload a zipfile with your `.pdf` and Jupyter Notebook.
-> 
 
 
 # What we look at when we grade
